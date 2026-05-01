@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>محول العملات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+    <h1>$سعر الصرف$</h1>
+    <h2><i> تطوير وانتاج ZIMA HOTS</i> </h2>
+    <hr>
+    <select id="fromCurrency">
+        <option value="USD">🇺🇸 دولار</option>
+        <option value="SAR">🇸🇦 سعودي</option>
+        <option value="YER_N">🇾🇪 صنعاء</option>
+        <option value="YER_S">🇾🇪 عدن</option>
+    </select>
+
+    <input type="number" id="amount" placeholder="اكتب المبلغ">
+
+    <button onclick="convert()">تحويل</button>
+
+    <div class="cards">
+        <div class="card"><span>🇺🇸 USD</span><span id="usdResult">0.00</span></div>
+        <div class="card"><span>🇸🇦 SAR</span><span id="sarResult">0.00</span></div>
+        <div class="card"><span>🇾🇪 صنعاء</span><span id="yerNorth">0.00</span></div>
+        <div class="card"><span>🇾🇪 عدن</span><span id="yerSouth">0.00</span></div>
+    </div>
+
+    <!-- الرسم البياني -->
+    <canvas id="chart"></canvas>
+
+    <p id="status"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
